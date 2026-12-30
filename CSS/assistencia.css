@@ -1,0 +1,27 @@
+
+.assist-acoes-topo {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.assist-form-card {
+  display: flex;
+  margin-bottom: 32px;
+  padding: 0;
+}
+.assist-form-card .auth-form-wrap { padding: 28px; }
+
+.enc-detalhe {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-sm);
+}
+.enc-detalhe-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.enc-detalhe-head h2 { font-size: 1.2rem; font-weight: 800; }
+.enc-detalhe-meta { color: var(--muted-fg); font-size: 14px; margin-top: 8px; }
+.enc-sec-title { font-size: .95rem; font-weight: 700; margin-top: 18px; margin-bottom: 8px; }

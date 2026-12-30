@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+ai-edge-litert
+numpy
+pillow
+python-multipart

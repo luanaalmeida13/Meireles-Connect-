@@ -1,0 +1,8 @@
+
+.ip-hist-title { font-size: .95rem; font-weight: 700; margin-top: 22px; margin-bottom: 8px; }
+.ip-hist-lista { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.ip-hist-lista li {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 8px 12px; background: var(--muted); border-radius: var(--radius);
+  font-size: 13px;
+}
